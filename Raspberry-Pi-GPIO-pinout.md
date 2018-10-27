@@ -1,0 +1,1 @@
+[[https://github.com/Yonder-Deep/terminus/blob/master/Wiki/GPIO%20pinout.jpg]]
