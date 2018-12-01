@@ -4,5 +4,9 @@ https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/i2c-clock-stretchi
 
 
 pip3 install Adafruit-Blinka
+
 pip3 install RPi.GPIO
+
+pip install adafruit-circuitpython-busdevice
+
 pip3 install adafruit-circuitpython-bno055
