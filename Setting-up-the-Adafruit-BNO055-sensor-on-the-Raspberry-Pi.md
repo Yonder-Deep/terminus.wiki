@@ -7,6 +7,9 @@ pip3 install Adafruit-Blinka
 
 pip3 install RPi.GPIO
 
-pip install adafruit-circuitpython-busdevice
+pip3 install adafruit-circuitpython-busdevice
 
-pip3 install adafruit-circuitpython-bno055
+pip3 install adafruit-circuitpython-register
+
+This is a wip on john/gyro
+
